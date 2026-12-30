@@ -1,0 +1,187 @@
+MIT License
+===========
+
+Copyright notices of the components under this license:
+
+  (C) 2020 Tomasz "Soveu" Marx
+  Copyright (c) 2006-2009 Graydon Hoare
+  Copyright (c) 2009 The Go Authors. All rights reserved.
+  Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+  Copyright (c) 2009-2013 Mozilla Foundation
+  Copyright (c) 2012-2013 Mozilla Foundation
+  Copyright (c) 2013-2014 The Rust Project Developers.
+  Copyright (c) 2013-2016 The rust-url developers
+  Copyright (c) 2013-2025 The rust-url developers
+  Copyright (c) 2014 Alex Crichton
+  Copyright (c) 2014 Carl Lerche and other MIO contributors
+  Copyright (c) 2014 Jameson Little
+  Copyright (c) 2014 Mathijs van de Nes
+  Copyright (c) 2014 Paho Lurie-Gregg
+  Copyright (c) 2014 Sean McArthur
+  Copyright (c) 2014 The html5ever Project Developers
+  Copyright (c) 2014 The Rust Project Developers
+  Copyright (c) 2014, Kang Seonghoon.
+  Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
+  Copyright (c) 2014-2022 Steven Fackler, Yuki Okushi
+  Copyright (c) 2014-2026 Alex Crichton
+  Copyright (c) 2015
+  Copyright (c) 2015 Alice Maz
+  Copyright (c) 2015 Andrew Gallant
+  Copyright (c) 2015 Bartłomiej Kamiński
+  Copyright (c) 2015 Danny Guo
+  Copyright (c) 2015 Edward Barnard
+  Copyright (c) 2015 Igor Shaula
+  Copyright (c) 2015 Jonathan Reem
+  Copyright (c) 2015 Keegan McAllister
+  Copyright (c) 2015 Nicholas Allegra (comex).
+  Copyright (c) 2015 nwin
+  Copyright (c) 2015 The Rust Project Developers
+  Copyright (c) 2015-2020 The rust-hex Developers
+  Copyright (c) 2016 Agamnentzar
+  Copyright (c) 2016 Amanieu d'Antras
+  Copyright (c) 2016 Artyom Pavlov
+  Copyright (c) 2016 Dropbox, Inc.
+  Copyright (c) 2016 Jelte Fennema
+  Copyright (c) 2016 Johann Tuffe
+  Copyright (c) 2016 Max Resch
+  Copyright (c) 2016 The roaring-rs developers.
+  Copyright (c) 2016 The Rust Project Developers
+  Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+  Copyright (c) 2016--2017
+  Copyright (c) 2016--2023
+  Copyright (c) 2016-2019 Ulrik Sverdrup "bluss" and scopeguard developers
+  Copyright (c) 2017 - Present Tauri Apps Contributors
+  Copyright (c) 2017 Andrew Gallant
+  Copyright (c) 2017 Artyom Pavlov
+  Copyright (c) 2017 Contributors
+  Copyright (c) 2017 Emilio Cobos Álvarez
+  Copyright (c) 2017 Frommi
+  Copyright (c) 2017 http-rs authors
+  Copyright (c) 2017 Ivan Dubrov
+  Copyright (c) 2017 Matthew D. Steele
+  Copyright (c) 2017 nabijaczleweli
+  Copyright (c) 2017 Photopea
+  Copyright (c) 2017 Pyfisch
+  Copyright (c) 2017 Robert Grosse
+  Copyright (c) 2017 Sergio Benitez
+  Copyright (c) 2017 Ted Driggs
+  Copyright (c) 2017-2018 Sergio Benitez
+  Copyright (c) 2017-2024 oyvindln
+  Copyright (c) 2018 Akash Kurdekar
+  Copyright (c) 2018 Ashley Mannix, Christopher Armstrong, Dylan DPC, Hunar Roop Kahlon
+  Copyright (c) 2018 Carl Lerche
+  Copyright (c) 2018 Jorge Aparicio
+  Copyright (c) 2018 Josh Stone
+  Copyright (c) 2018 Matthew D. Steele
+  Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
+  Copyright (c) 2018 The Servo Project Developers
+  Copyright (c) 2018-2019 dirs-rs contributors
+  Copyright (c) 2018-2019 The RustCrypto Project Developers
+  Copyright (c) 2018-2025 The rust-random Project Developers
+  Copyright (c) 2018-2026 The rust-random Project Developers
+  Copyright (c) 2019 Bojan
+  Copyright (c) 2019 Daniel "Lokathor" Gee.
+  Copyright (c) 2019 Graham Esau
+  Copyright (c) 2019 nabijaczleweli
+  Copyright (c) 2019 Osspial
+  Copyright (c) 2019 The Crossbeam Project Developers
+  Copyright (c) 2019 Tokio Contributors
+  Copyright (c) 2019-present VoidZero Inc. and Vite contributors
+  Copyright (c) 2020 Frommi
+  Copyright (c) 2020 Osspial
+  Copyright (c) 2020 Soveu
+  Copyright (c) 2020-2022 Tauri Programme within The Commons Conservancy
+  Copyright (c) 2020-2023 Ngo Iok Ui & Tauri Programme within The Commons Conservancy
+  Copyright (c) 2020-2025 The RustCrypto Project Developers
+  Copyright (c) 2021 Chip Reed
+  Copyright (c) 2021 RustCrypto Developers
+  Copyright (c) 2021 the Deno authors
+  Copyright (c) 2022 Bartłomiej Maryńczak
+  Copyright (c) 2022 Chance Dinkins
+  Copyright (c) 2022-2022 Tauri Programme within The Commons Conservancy
+  Copyright (c) 2023 - Present Tauri Apps Contributors
+  Copyright (c) 2023 Jacob Pratt et al.
+  Copyright (c) 2023 Mykola Humanov
+  Copyright (c) 2023 The Rust Project Developers
+  Copyright (c) 2024 Jacob Pratt et al.
+  Copyright (c) [2021] [Marvin Countryman]
+  Copyright (c) Aleksey Kladov
+  Copyright (c) Alex Crichton
+  Copyright (c) Ashley Williams
+  Copyright (c) David Tolnay
+  Copyright (c) Erick Tryzelaar
+  Copyright (c) Ferrous Systems
+  Copyright (c) Individual contributors
+  Copyright (c) Jacob Pratt
+  Copyright (c) Jacob Pratt et al.
+  Copyright (c) Jane Lusby
+  Copyright (C) Jonas Schievink <jonasschievink@gmail.com>
+  Copyright (c) Kornel
+  Copyright (c) Matt Mastracci
+  Copyright (c) Microsoft Corporation.
+  Copyright (c) Oliver Schneider
+  Copyright (c) Rain
+  Copyright (c) Steve Klabnik
+  Copyright (c) Stjepan Glavina
+  Copyright (c) Tauri Programme within The Commons Conservancy
+  Copyright (c) Ted Driggs
+  Copyright (c) the cargo authors
+  Copyright (c) The image-rs Developers
+  Copyright (c) The Knurling-rs developers
+  Copyright (c) the pin-project-lite authors
+  Copyright (c) The Rust Project Developers
+  Copyright (c) The rust-url developers
+  Copyright (c) The Servo Project Developers
+  Copyright (c) The UNIC Project Developers
+  Copyright (c) the webview2-rs authors
+  Copyright (c) the winnow authors
+  Copyright (c) Tokio Contributors
+  Copyright (c) Without Boats
+  Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+  Copyright 2012-2016 The Rust Project Developers.
+  Copyright 2013-2014 RAD Game Tools and Valve Software
+  Copyright 2014 Alex Chricton
+  Copyright 2014 Paho Lurie-Gregg
+  Copyright 2015 Nicholas Allegra (comex).
+  Copyright 2016 Nika Layzell
+  Copyright 2016-2026 Frank Denis.
+  Copyright 2017 http-rs authors
+  Copyright 2017 Sergio Benitez
+  Copyright 2020 Tomasz "Soveu" Marx
+  Copyright 2022 Kirill Chibisov
+  Copyright 2023 Jacob Pratt et al.
+  Copyright 2024 Chance Dinkins
+  Copyright 2024 Jacob Pratt et al.
+  Copyright Mozilla Foundation
+  copyright protection under copyright law or other applicable laws.
+  Copyright {20\d{2}(-20\d{2})?} Tauri Programme within The Commons Conservancy
+  Copyright © 1991-2018 Unicode, Inc. All rights reserved.
+  Copyright © 1991-2023 Unicode, Inc.
+  Copyright © 1993,2004 Sun Microsystems or
+  Copyright © 2003-2009 Bruce D. Evans or
+  Copyright © 2003-2009 Steven G. Kargl or
+  Copyright © 2003-2011 David Schultz or
+  Copyright © 2005-2020 Rich Felker, et al.
+  Copyright © 2008 Stephen L. Moshier or
+  Copyright © 2017-2018 Arm Limited
+  Copyright © `2015` `Sebastian Thiel`
+
+------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

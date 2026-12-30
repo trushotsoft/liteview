@@ -1,0 +1,52 @@
+[package]
+name = "liteview"
+version = "1.2.0"
+description = "轻览 LiteView — 本地设计文件预览工具"
+authors = ["群像设计工作室"]
+edition = "2021"
+
+[lib]
+name = "liteview_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+# schemars 0.8.22 在 preserve_order 特性下用 indexmap::IndexMap<K,V>，但只开了 serde-1、未开 std，
+# 而 indexmap 1.8/1.9 的 std 已非默认特性 -> RandomState 不可用报 E0107。
+# schemars 经 tauri-build 进入构建依赖上下文，cargo 按依赖种类分别合并特性，
+# 故需在此显式开 std（仅 [dependencies] 不足以传过去）。
+indexmap = { version = "1.8", features = ["std"] }
+
+[dependencies]
+# custom-protocol 必须启用：tauri 靠它区分生产/开发模式。
+# 纯 `cargo build` 编译时若不启用，会被当成开发模式，运行时去连 devUrl(localhost) 导致「拒绝连接」。
+tauri = { version = "2", features = ["custom-protocol", "image-png"] }
+# 见 [build-dependencies] 注释：与构建依赖上下文统一 indexmap 特性，避免 schemars 编出 E0107。
+indexmap = { version = "1.8", features = ["std"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+
+# 仅启用回收站 / 已知目录所需的 COM / Shell 绑定：
+# IFileOperation（把文件移入回收站而非永久删除）、SHGetKnownFolderPath（系统目录保护不依赖环境变量）。
+# 登记见仓库根目录 THIRD_PARTY_NOTICES.md。
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = ["Win32_UI_Shell", "Win32_System_Com"] }
+
+# ===== 发布体积优化（减小单文件 exe） =====
+# opt-level="s"：体积优先；lto=true + codegen-units=1：链接期优化、去掉冗余
+# strip=true：剥离符号表。代价：编译时间 1-3 分钟 → 5-10 分钟（仅 release）
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+# ===== exe 属性「语言」改为简体中文 =====
+# tauri-build 生成 Windows 版本信息资源时不调用 set_language，
+# 而 tauri-winres 默认为语言中性(0)，导致 exe 属性显示「语言中性」。
+# 这里用本地 patch 覆盖默认值为 0x0804（简体中文），其余行为与上游一致。
+[patch.crates-io]
+tauri-winres = { path = "../_patch/tauri-winres" }
