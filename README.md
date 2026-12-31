@@ -4,7 +4,7 @@
 
 预览 PSD、AI、PDF、SVG 等设计文件，支持多页翻页、5%–800% 缩放与打印当前页。
 
-[下载最新版](https://github.com/TrushotSoft/liteview/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/TrushotSoft/liteview/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
+[下载最新版](https://github.com/trushotsoft/liteview/releases/latest) · [更新日志](./CHANGELOG.md) · [反馈问题](https://github.com/trushotsoft/liteview/issues) · [全部软件](https://www.qunxiang.com.cn/products/)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## 快速开始
 
-1. 打开[最新版发布页](https://github.com/TrushotSoft/liteview/releases/latest)，在 **Assets** 中下载以 `LiteView-setup-` 开头的安装包，双击运行并按向导完成安装。
+1. 打开[最新版发布页](https://github.com/trushotsoft/liteview/releases/latest)，在 **Assets** 中下载以 `LiteView-setup-` 开头的安装包，双击运行并按向导完成安装。
 2. 启动轻览，按 `Ctrl+O` 选择文件，或将 AI、PSD、TIFF、PDF、SVG 与 JPEG、PNG 等图片拖入窗口。
 3. 滚轮或缩放按钮调整比例（5%–800%），拖动平移，左右方向键翻页；点「适应」或双击画面恢复整页显示。
 4. 需要纸质稿时点「打印」，输出当前页。
@@ -61,7 +61,7 @@
 
 ## 反馈
 
-请在 [Issues](https://github.com/TrushotSoft/liteview/issues) 中注明软件版本、系统版本、文件格式、操作步骤与报错原文。截图请遮盖客户资料，勿上传原始文件。
+请在 [Issues](https://github.com/trushotsoft/liteview/issues) 中注明软件版本、系统版本、文件格式、操作步骤与报错原文。截图请遮盖客户资料，勿上传原始文件。
 
 ## 许可
 
